@@ -1,7 +1,30 @@
 {
-  "aktualizovano": "2027-01-01T10:21:34Z",
+  "aktualizovano": "2027-01-02T09:40:58Z",
   "obec": "Česká Třebová",
   "url_zdroj": "https://www.ceska-trebova.cz",
-  "pocet_stranek": 0,
-  "stranky": []
+  "pocet_stranek": 2,
+  "stranky": [
+    {
+      "url": "https://www.ceska-trebova.cz/dp",
+      "nadpis": "Přehled dokumentů: Česká Třebová",
+      "ukazka": "Přehled dokumentů Zobrazeno je 15 z celkem 8103 záznamů na stránce: -1- 2 3 4 5 ... 541 Česká Třebová se rozloučila s rokem 2026 (1.1.2027) Poslední den roku se na Starém náměstí sešli obyvatelé města, aby společně shlédli silvestrovský ohňostroj. Starosta města Zdeněk Řehák popřál přítomným mnoho štěstí a zdraví do nového roku a po přípitku už zraky všech směřovaly na oblohu. Složka dokumentů: Zp",
+      "kategorie": "odpady",
+      "klicova_slova": [
+        "odpad",
+        "svoz",
+        "oze",
+        "park",
+        "voda"
+      ]
+    },
+    {
+      "url": "https://www.ceska-trebova.cz/vismo/kalendar.asp?id_org=2175",
+      "nadpis": "Kalendář akcí: Česká Třebová",
+      "ukazka": "Kalendář akcí Filtrovat akce: Sport Turistika Divadlo Výstava Koncert Pohádka Taneční Kino Youtube Přednáška Javorka Ostatní Vše Tip: Po najetí kurzoru myši na den se objeví seznam plánovaných akcí pro ten daný den. << Prosinec 2026 Leden 2027 Únor 2027 >> Po Út St Čt Pá So Ne 52. týden 28 Výstava 29 Výstava 30 Výstava 31 Výstava 1 Javorka Ostatní Výstava 2 Javorka Ostatní Výstava 3 Javorka Ostatn",
+      "kategorie": "strategie",
+      "klicova_slova": [
+        "plan"
+      ]
+    }
+  ]
 }
